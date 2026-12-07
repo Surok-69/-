@@ -1,6 +1,4 @@
-bin/
-obj/
-.vscode/
+
 
 # Visual Studio, build output and local editor state
 .vs/
