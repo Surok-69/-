@@ -1,3 +1,41 @@
 bin/
 obj/
 .vscode/
+
+# Visual Studio, build output and local editor state
+.vs/
+.vscode/
+.idea/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+TestResults/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+
+# Local credentials and private keys
+.env
+.env.*
+!.env.example
+!.env.template
+*.pfx
+*.p12
+*.pem
+*.key
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*~
