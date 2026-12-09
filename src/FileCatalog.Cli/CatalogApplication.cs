@@ -2,7 +2,6 @@ using FileCatalog.Core;
 
 namespace FileCatalog.Cli;
 
-/// <summary>Консольный интерфейс с подменяемыми потоками для автоматических тестов.</summary>
 public sealed class CatalogApplication
 {
     private readonly TextReader _input;
@@ -11,7 +10,6 @@ public sealed class CatalogApplication
     private readonly CatalogRepository _repository = new();
     private readonly ItemParser _parser = new();
 
-    /// <summary>Использует переданные потоки; не закрывает их.</summary>
     public CatalogApplication(TextReader input, TextWriter output, TextWriter error)
     {
         ArgumentNullException.ThrowIfNull(input);
@@ -20,7 +18,6 @@ public sealed class CatalogApplication
         _input = input; _output = output; _error = error;
     }
 
-    /// <summary>Возвращает 0 при успехе, 1 при ошибке данных/файла, 2 при ошибке аргументов.</summary>
     public int Run(string[] args)
     {
         if (args.Length == 0) return RunMenu();

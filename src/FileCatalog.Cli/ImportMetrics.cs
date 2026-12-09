@@ -4,12 +4,10 @@ using FileCatalog.Core;
 
 namespace FileCatalog.Cli;
 
-/// <summary>Замер одного импорта. Объём выделений не равен объёму живых объектов.</summary>
 public static class ImportMetrics
 {
     private static readonly JsonSerializerOptions MetricsJsonOptions = new() { WriteIndented = true };
 
-    /// <summary>Импортирует файл и сохраняет измерения в JSON, если указан путь.</summary>
     public static ImportResult Measure(CatalogImporter importer, CatalogRepository repository, string inputPath, string? metricsPath)
     {
         using Process process = Process.GetCurrentProcess();

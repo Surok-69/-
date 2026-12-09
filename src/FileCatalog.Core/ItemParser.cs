@@ -2,13 +2,10 @@ using System.Globalization;
 
 namespace FileCatalog.Core;
 
-/// <summary>Создаёт файлы, папки и ярлыки из записей с пробелами и кавычками.</summary>
 public sealed class ItemParser : IItemParser
 {
     private static readonly string[] SupportedDateFormats = ["yyyy.MM.dd", "dd.MM.yyyy"];
 
-    /// <summary>Разбирает запись. Основная дата yyyy.MM.dd; dd.MM.yyyy поддержана для старых данных.</summary>
-    /// <exception cref="ItemFormatException">Строка не соответствует формату.</exception>
     public CatalogItem Parse(string? line)
     {
         if (string.IsNullOrWhiteSpace(line)) throw new ItemFormatException("Строка пустая.");
